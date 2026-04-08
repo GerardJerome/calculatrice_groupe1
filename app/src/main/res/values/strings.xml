@@ -2,4 +2,15 @@
     <string name="app_name" translatable="false">calculatrice_groupe1</string>
     <string name="text_bouton_calculatrice">Calculatrice</string>
     <string name="text_bouton_historique">historique</string>
+    <string name= "text_bouton0" translatable="false">0</string>
+    <string name= "text_bouton1" translatable="false">1</string>
+    <string name= "text_bouton2" translatable="false">2</string>
+    <string name= "text_bouton3" translatable="false">3</string>
+    <string name= "text_bouton4" translatable="false">4</string>
+    <string name= "text_bouton5" translatable="false">5</string>
+    <string name= "text_bouton6" translatable="false">6</string>
+    <string name= "text_bouton7" translatable="false">7</string>
+    <string name= "text_bouton8" translatable="false">8</string>
+    <string name= "text_bouton9" translatable="false">9</string>
+
 </resources>
