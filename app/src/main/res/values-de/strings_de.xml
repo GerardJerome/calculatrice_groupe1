@@ -2,5 +2,6 @@
 <resources>
     <string name="text_bouton_calculatrice">Calculatrice en allemand</string>
     <string name="text_bouton_historique">historique en allemand</string>
+    <string name="text_menu_raz"> RAZ en allemand</string>
 
 </resources>

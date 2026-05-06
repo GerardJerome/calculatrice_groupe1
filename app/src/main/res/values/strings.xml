@@ -12,5 +12,10 @@
     <string name= "text_bouton7" translatable="false">7</string>
     <string name= "text_bouton8" translatable="false">8</string>
     <string name= "text_bouton9" translatable="false">9</string>
+    <string name="text_bouton_add" translatable="false">+</string>
+    <string name="text_bouton_substract" translatable="false">-</string>
+    <string name="text_bouton_multiply" translatable="false">x</string>
+    <string name="text_bouton_divide" translatable="false">/</string>
+    <string name="text_menu_raz"> RAZ</string>
 
 </resources>
